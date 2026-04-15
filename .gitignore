@@ -1,3 +1,7 @@
-__pycache__/ 
-venv/ 
 .env 
+football_hunter.db
+football_hunter.db-journal
+venv/
+__pycache__/
+.DS_Store
+node_modules/
